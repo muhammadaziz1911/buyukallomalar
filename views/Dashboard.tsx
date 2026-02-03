@@ -85,7 +85,7 @@ const Dashboard: React.FC<Props> = ({ user, results, testActive }) => {
           </div>
           <div>
             <p className="text-xs text-slate-500 font-bold uppercase">Sana</p>
-            <p className="font-bold text-slate-800">9-fevral, 2024</p>
+            <p className="font-bold text-slate-800">9-fevral, 2026</p>
           </div>
         </div>
         <div className="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex items-center gap-4">

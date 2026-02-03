@@ -152,7 +152,7 @@ const App: React.FC = () => {
       {/* Simple Footer */}
       <footer className="bg-slate-900 text-slate-400 py-8 border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 text-center">
-          <p className="text-sm mb-2">&copy; 2024 NamDTU Mexanika Fakulteti. Barcha huquqlar himoyalangan.</p>
+          <p className="text-sm mb-2">&copy; 2026 NamDTU Mexanika Fakulteti. Barcha huquqlar himoyalangan.</p>
           <p className="text-xs text-slate-500 italic">"Buyuk allomalar" ko'rik-tanlovi uchun maxsus yaratildi.</p>
         </div>
       </footer>

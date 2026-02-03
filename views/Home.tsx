@@ -29,7 +29,7 @@ const Home: React.FC<{ testActive: boolean }> = ({ testActive }) => {
               <li><i className="fa-solid fa-check text-green-500 mr-2"></i> Har bir savol uchun 40 soniya vaqt beriladi.</li>
               <li><i className="fa-solid fa-check text-green-500 mr-2"></i> Har bir to'g'ri javob uchun 2 ball (Max: 50 ball).</li>
               <li><i className="fa-solid fa-check text-green-500 mr-2"></i> 1-2-3 o'rin egalari maxsus sertifikat bilan taqdirlanadi.</li>
-              <li><i className="fa-solid fa-calendar text-[#001f3f] mr-2"></i> Sana: 9-fevral, 2024-yil.</li>
+              <li><i className="fa-solid fa-calendar text-[#001f3f] mr-2"></i> Sana: 9-fevral, 2026-yil.</li>
             </ul>
           </div>
 
